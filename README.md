@@ -165,8 +165,9 @@ See `docs/Technical_Report.pdf` and `evidence/performance_summary.csv` for measu
 - Poster: `poster/Rushikesh_Dispatch_Poster.pdf`.
 - Report and study guide: `docs/Technical_Report.pdf`, `docs/Beginner_Guide.pdf`.
 - Video/demo script: `docs/Presentation_and_Demo_Script.md`.
-- LinkedIn and YouTube drafts: `docs/Publishing_Drafts.md`.
-- Blackboard checklist: `docs/Submission_Checklist.md`.
+- LinkedIn: [https://lnkd.in/p/gtZRySUp]
+-  YouTube:[https://youtu.be/xgTENnIYGkE?si=QOWjSbSMH70uc35n]
+  
 
 ## Public links - complete after publishing
 GitHub repository: PENDING PUBLICATION  
