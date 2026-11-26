@@ -1,0 +1,146 @@
+[
+  {
+    "dataset_size": 100,
+    "operation": "seed_insert_batch",
+    "repetitions": 5,
+    "median_us": 238.048,
+    "min_us": 149.971,
+    "max_us": 592.578
+  },
+  {
+    "dataset_size": 100,
+    "operation": "find_batch",
+    "repetitions": 5,
+    "median_us": 5.105,
+    "min_us": 4.824,
+    "max_us": 6.076
+  },
+  {
+    "dataset_size": 100,
+    "operation": "dispatch_one",
+    "repetitions": 5,
+    "median_us": 3.089,
+    "min_us": 2.879,
+    "max_us": 7.921
+  },
+  {
+    "dataset_size": 100,
+    "operation": "save_snapshot",
+    "repetitions": 5,
+    "median_us": 592.895,
+    "min_us": 459.472,
+    "max_us": 839.28
+  },
+  {
+    "dataset_size": 100,
+    "operation": "load_snapshot",
+    "repetitions": 5,
+    "median_us": 913.957,
+    "min_us": 322.812,
+    "max_us": 1140.641
+  },
+  {
+    "dataset_size": 100,
+    "operation": "delete_one",
+    "repetitions": 5,
+    "median_us": 3.873,
+    "min_us": 3.346,
+    "max_us": 4.187
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "seed_insert_batch",
+    "repetitions": 5,
+    "median_us": 1857.787,
+    "min_us": 1685.351,
+    "max_us": 6040.063
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "find_batch",
+    "repetitions": 5,
+    "median_us": 51.921,
+    "min_us": 51.022,
+    "max_us": 69.128
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "dispatch_one",
+    "repetitions": 5,
+    "median_us": 3.621,
+    "min_us": 3.467,
+    "max_us": 4.265
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "save_snapshot",
+    "repetitions": 5,
+    "median_us": 5353.5,
+    "min_us": 3046.822,
+    "max_us": 8040.739
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "load_snapshot",
+    "repetitions": 5,
+    "median_us": 4046.33,
+    "min_us": 2861.229,
+    "max_us": 6384.452
+  },
+  {
+    "dataset_size": 1000,
+    "operation": "delete_one",
+    "repetitions": 5,
+    "median_us": 12.45,
+    "min_us": 11.607,
+    "max_us": 14.017
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "seed_insert_batch",
+    "repetitions": 5,
+    "median_us": 21254.847,
+    "min_us": 18072.787,
+    "max_us": 40137.485
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "find_batch",
+    "repetitions": 5,
+    "median_us": 2024.056,
+    "min_us": 1469.519,
+    "max_us": 3403.805
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "dispatch_one",
+    "repetitions": 5,
+    "median_us": 5.855,
+    "min_us": 5.292,
+    "max_us": 6.105
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "save_snapshot",
+    "repetitions": 5,
+    "median_us": 46640.458,
+    "min_us": 43762.296,
+    "max_us": 53221.736
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "load_snapshot",
+    "repetitions": 5,
+    "median_us": 51994.473,
+    "min_us": 44225.007,
+    "max_us": 81773.647
+  },
+  {
+    "dataset_size": 10000,
+    "operation": "delete_one",
+    "repetitions": 5,
+    "median_us": 88.232,
+    "min_us": 85.97,
+    "max_us": 265.949
+  }
+]

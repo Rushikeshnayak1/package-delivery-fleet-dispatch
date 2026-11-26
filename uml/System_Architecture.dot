@@ -1,0 +1,23 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.25", ranksep="0.65", fontname="DejaVu Sans"];
+ node [shape=record, fontname="DejaVu Sans", fontsize=12, style=filled, fillcolor="#F2F6FA", color="#193B52", margin="0.12,0.08"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#345A70"];
+
+ app [label="{Application / main|Menu and line-based input validation\lOwns DispatchCenter\l}", fillcolor="#DCEEF4"];
+ center [label="{DispatchCenter|Shipment and resource workflows\lAssignment and history invariants\l}",fillcolor="#DCEEF4"];
+ domain [label="{Domain objects|Shipment + derived types\lVehicle + Van / Truck\lDriver, Route, Assignment, DeliveryEvent\l}"];
+ ds [label="{Custom data structures|HashTable: shipments and used tracking IDs\lPriorityQueue: pending dispatch\lQueue: available drivers\lLinkedList: event history and hash chains\l}"];
+ persistence [label="{Persistence|save() / load() / exists()\lVersioned snapshot + .tmp / .bak\l}"];
+ perf [label="{Performance|measure() / log() / benchmark()\lsteady_clock + CSV evidence\l}"];
+ snapshot [label="{Files|dispatch.txt: state\lperformance.csv: measurements\l}"];
+ app -> center [label="calls public operations"];
+ center -> domain [label="composes / manages"];
+ center -> ds [label="stores and schedules"];
+ app -> persistence [label="save / reload"];
+ app -> perf [label="measure workflow"];
+ persistence -> center [label="public snapshots",constraint=false];
+ perf -> center [label="isolated benchmarks",constraint=false];
+ persistence -> snapshot [label="read / write"];
+ perf -> snapshot [label="append log"];
+ {rank=same; domain; ds; persistence; perf;}
+}

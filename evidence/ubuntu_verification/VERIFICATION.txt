@@ -1,0 +1,8 @@
+Verified: 2026-11-24T21:29:01.545957+00:00
+Platform: Linux x86_64
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+Strict C++17 build with -Wall -Wextra -Wpedantic -Werror: passed.
+66 C++ checks and 6 CLI scenarios passed.
+Fresh benchmark: 90 measurements, six operations, three sizes, five repetitions.
+Linux host verification; Ubuntu installation/build instructions provided.
+Original evidence and report timing table preserved separately.

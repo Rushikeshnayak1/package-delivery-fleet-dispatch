@@ -1,0 +1,6 @@
+g++ (Debian 14.2.0-19) 14.2.0
+Platform: Linux-6.18.57-x86_64-with-glibc2.41
+Build: -std=c++17 -O2 -Wall -Wextra -Wpedantic
+5 repetitions at n=100,1000,10000; steady_clock; microseconds; local single process.
+Address/undefined sanitizers: -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer.
+LeakSanitizer unavailable under the host tracing environment; detect_leaks=0 for sanitizer execution.

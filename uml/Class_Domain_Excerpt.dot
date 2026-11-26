@@ -1,0 +1,33 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.25", ranksep="0.65", fontname="DejaVu Sans"];
+ node [shape=record, fontname="DejaVu Sans", fontsize=12, style=filled, fillcolor="#F2F6FA", color="#193B52", margin="0.12,0.08"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#345A70"];
+
+ center [label="{DispatchCenter|- shipments: HashTable\<shared_ptr\<Shipment\>\>\l- pending: PriorityQueue\<DispatchEntry, DispatchHigher\>\l- availableDrivers: Queue\<string\>\l- drivers / vehicles / routes / assignments\l- events: LinkedList\<DeliveryEvent\>\l|+ addShipment(...)\l+ findShipment(id): const Shipment & [const]\l+ dispatchNext(): string\l+ finishDelivery(id, success, note)\l+ retryDelivery(id)\l+ writeSnapshot(out) [const]\l+ validate() [const]\l}",fillcolor="#DCEEF4"];
+ shipment [label="{Shipment [abstract]|- id, recipient, address, route: string\l- weight: double\l- sequence: uint64\l- status: Status; attempts: unsigned\l|+ Shipment() / Shipment(...) / Shipment(const Shipment &)\l+ type(), priority(), handling(), clone() [virtual const]\l+ getters() [const] / setRecipient() / setAddress()\l+ dispatch() / finish() / retry() / cancel()\l+ operator==(), operator\<() [const]\l+ operator\<\< (friend output)\l}"];
+ standard [label="{StandardShipment|+ priority() [const]: 1\l+ handling(), type(), clone() [override]\l}"];
+ express [label="{ExpressShipment|+ priority() [const]: 3\l+ handling(), type(), clone() [override]\l}"];
+ fragile [label="{FragileShipment|+ priority() [const]: 2\l+ handling(), type(), clone() [override]\l}"];
+ vehicle [label="{Vehicle [abstract]|- id: string; capacity: double\l|+ getId(), getCapacity() [const]\l+ canCarry(const Shipment &) [const]\l+ type(), instructions(), clone() [virtual const]\l}"];
+ van [label="{Van|+ type(), instructions(), clone() [override]\l}"];
+ truck [label="{Truck|+ type(), instructions(), clone() [override]\l}"];
+ driver [label="{Driver|- id, name: string\l|+ getId(), getName() [const]\l+ setName(value)\l}"];
+ route [label="{Route|- id, destination: string\l|+ getId(), getDestination() [const]\l}"];
+ assignment [label="{Assignment|- shipment, driver, vehicle: string IDs\l|+ getShipment(), getDriver(), getVehicle() [const]\l}"];
+ event [label="{DeliveryEvent|- timestamp, shipment, action, detail: string\l|+ getters() [const]\l}"];
+
+ standard -> shipment [arrowhead=empty,constraint=false]; express -> shipment [arrowhead=empty,constraint=false]; fragile -> shipment [arrowhead=empty,constraint=false];
+ van -> vehicle [arrowhead=empty,constraint=false]; truck -> vehicle [arrowhead=empty,constraint=false];
+ center -> shipment [dir=both,arrowtail=diamond,arrowhead=none,taillabel="1",headlabel="0..*",label="owns cloned values"];
+ center -> vehicle [dir=both,arrowtail=diamond,arrowhead=none,taillabel="1",headlabel="0..*"];
+ center -> driver [dir=both,arrowtail=diamond,arrowhead=none,headlabel="0..*"];
+ center -> route [dir=both,arrowtail=diamond,arrowhead=none,headlabel="0..*"];
+ center -> assignment [dir=both,arrowtail=diamond,arrowhead=none,headlabel="0..*"];
+ center -> event [dir=both,arrowtail=diamond,arrowhead=none,headlabel="0..*"];
+ shipment -> standard [style=invis]; shipment -> express [style=invis]; shipment -> fragile [style=invis];
+ vehicle -> van [style=invis]; vehicle -> truck [style=invis];
+ fragile -> driver [style=invis]; truck -> assignment [style=invis];
+ {rank=same; shipment; vehicle;}
+ {rank=same; standard; express; fragile; van; truck;}
+ {rank=same; driver; route; assignment; event;}
+}

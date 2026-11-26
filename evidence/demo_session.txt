@@ -1,0 +1,206 @@
+PACKAGE DELIVERY & FLEET DISPATCH SYSTEM
+Rushikesh Nayak | CSC-6021 | Synthetic data only
+No snapshot found. Starting empty. Use Demo Data or add a route first.
+
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: Synthetic shipments (1-20000): Seed complete.
+
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: 
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: PKG2 -> driver D001, Local delivery using van; Dispatch before lower-priority parcels
+[Timing] dispatch: 8.692 us
+
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: Tracking number: Delivery note: 
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: Tracking number: 
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: PKG2 -> driver D002, Local delivery using van; Dispatch before lower-priority parcels
+[Timing] dispatch: 2.391 us
+
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: Tracking number: Delivery note: 
+DISPATCH AND DELIVERY
+1 Dispatch next
+2 Mark delivered
+3 Mark failed
+4 Retry failed delivery
+5 View resources/assignments
+0 Back
+Choice: 
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: 
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: Tracking number: New recipient: New address: 
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: Tracking number: 
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: Tracking number: [Timing] delete: 1.519 us
+
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: 
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: 
+REPORTS
+1 Status summary
+2 Ranked shipments
+3 Driver workload
+4 Delivery history
+0 Back
+Choice: STATUS SUMMARY
+Cancelled: 0
+Delivered: 1
+Dispatched: 0
+Failed: 0
+Pending: 4
+
+REPORTS
+1 Status summary
+2 Ranked shipments
+3 Driver workload
+4 Delivery history
+0 Back
+Choice: RANKED SHIPMENTS (priority descending; registration sequence ascending)
+PKG2 | Express | Demo Recipient 2 | Synthetic Address 2 | 2 kg | route R002 | Delivered | attempts 2 | Dispatch before lower-priority parcels
+PKG5 | Express | Demo Recipient 5 | Synthetic Address 5 | 5 kg | route R001 | Pending | attempts 0 | Dispatch before lower-priority parcels
+PKG6 | Fragile | Demo Recipient 6 | Synthetic Address 6 | 6 kg | route R002 | Pending | attempts 0 | Upright, padded and careful handling
+PKG1 | Standard | Updated Demo | New Synthetic Address | 1 kg | route R001 | Pending | attempts 0 | Normal parcel handling
+PKG4 | Standard | Demo Recipient 4 | Synthetic Address 4 | 4 kg | route R002 | Pending | attempts 0 | Normal parcel handling
+
+REPORTS
+1 Status summary
+2 Ranked shipments
+3 Driver workload
+4 Delivery history
+0 Back
+Choice: DRIVER WORKLOAD (current assignments)
+D001 | Demo Driver One | active deliveries 0
+D002 | Demo Driver Two | active deliveries 0
+Available: 2, active: 0
+
+REPORTS
+1 Status summary
+2 Ranked shipments
+3 Driver workload
+4 Delivery history
+0 Back
+Choice: Tracking number (blank = all, includes deleted history): 2026-11-19T19:44:40Z | PKG2 | Created | Express shipment registered
+2026-11-19T19:44:40Z | PKG2 | Dispatched | Driver D001, vehicle V001
+2026-11-19T19:44:40Z | PKG2 | Failed | Driver D001: Recipient unavailable
+2026-11-19T19:44:40Z | PKG2 | Retry | Requeued after failed attempt
+2026-11-19T19:44:40Z | PKG2 | Dispatched | Driver D002, vehicle V001
+2026-11-19T19:44:40Z | PKG2 | Delivered | Driver D002: Delivered safely
+
+REPORTS
+1 Status summary
+2 Ranked shipments
+3 Driver workload
+4 Delivery history
+0 Back
+Choice: 
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: [Timing] save: 77.209 us
+Save successful.

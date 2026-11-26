@@ -1,0 +1,34 @@
+RUSHIKESH NAYAK - COMPLETE PACKAGE DELIVERY & FLEET DISPATCH SYSTEM
+
+UBUNTU
+1. Extract the complete ZIP into its own folder.
+2. Open Terminal inside Rushikesh_Dispatch_Ubuntu.
+3. Run: bash build_ubuntu.sh
+4. Run: ./dispatch
+5. Read UBUNTU_START.md and README.md.
+6. Run tests: bash test_ubuntu.sh
+
+If g++ or make is missing, install build-essential. Python 3 runs the optional
+CLI integration tests. No external C++ libraries are needed. C++17 is required.
+
+The complete version uses include/ and src/ subfolders. Build using make or the
+supplied script. The old flat-folder compile command from the lessons does not
+apply. Keep your MyDispatchProject learning folder separate.
+
+INCLUDED FEATURES
+Registration and lookup, priority dispatch, FIFO drivers, capacity checks,
+active assignments, delivery completion/failure/retry, updates, cancellation,
+deletion, reports, permanent audit history, save/reload/export, automatic startup
+load and exit save, synthetic demo generation, and repeatable benchmarks.
+
+INCLUDED EVIDENCE
+C++ source, tests, synthetic data, two separate UML diagrams, technical report,
+beginner guide, source-code listing, poster, PowerPoint, demo script, publishing
+drafts, and requirements/submission checklists.
+
+STUDENT REQUIREMENTS STILL OUTSTANDING
+Understand the code, develop genuine commit history (8 meaningful commits over
+4 real development days), record and publish your presentation, publish the
+LinkedIn post with the actual instructor tag, add real cross-links, demonstrate
+live, and submit on Blackboard. Publication placeholders must be filled in.
+Prepared with AI assistance. Follow your instructor's assistance/disclosure rules.

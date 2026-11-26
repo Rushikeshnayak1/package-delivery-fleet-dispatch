@@ -1,0 +1,73 @@
+make: Entering directory '/workspace/scratch/5cf5fb5ead73/Rushikesh_Dispatch_Ubuntu'
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Iinclude src/Domain.cpp src/DispatchCenter.cpp src/Persistence.cpp src/Performance.cpp src/Application.cpp src/main.cpp -o dispatch
+g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Iinclude src/Domain.cpp src/DispatchCenter.cpp src/Persistence.cpp src/Performance.cpp tests/test_main.cpp -o tests_runner
+./tests_runner
+PASS: empty list removal
+PASS: list deep copy
+PASS: list assignment and self assignment
+PASS: remove middle node
+PASS: remove tail and head
+PASS: reuse after last removal
+PASS: driver FIFO order
+PASS: empty queue front
+PASS: hash growth preserves 10000 records
+PASS: duplicate hash key
+PASS: hash delete and missing search
+PASS: hash independent copy
+PASS: heap matches independently sorted random values
+PASS: empty heap removal
+PASS: heap remove/filter restores order
+PASS: dispatch empty center
+PASS: tracking number not found
+PASS: unknown route rejected
+PASS: zero weight rejected
+PASS: nonfinite weight rejected
+PASS: invalid shipment type
+PASS: duplicate tracking number
+PASS: virtual shipment behavior
+PASS: comparison operators
+PASS: output operator
+PASS: Express first and FIFO driver
+PASS: same-priority registration order and truck fit
+PASS: no available driver
+PASS: cannot delete active shipment
+PASS: cannot delete busy driver
+PASS: cannot delete busy vehicle
+PASS: cannot cancel active shipment
+PASS: cannot edit active shipment
+PASS: failed delivery releases driver
+PASS: retry restores pending heap
+PASS: retry dispatch increments attempts
+PASS: delivered shipment cannot retry
+PASS: cannot finish twice
+PASS: cancel pending shipment
+PASS: deleted tracking number cannot be reused
+PASS: deleted audit history retained
+PASS: getter setter update
+PASS: invalid address rejected
+PASS: validation prevents partial update
+PASS: DispatchCenter copy clones shipments
+PASS: DispatchCenter assignment independent and self safe
+PASS: exact save load round trip with active delivery
+PASS: restored assignment and resources work
+PASS: second save retains backup
+PASS: truncated load rejected
+PASS: failed reload preserves live data
+PASS: missing file rejected
+PASS: directory cannot replace snapshot
+PASS: unsupported version rejected
+PASS: extra fields rejected
+PASS: records after footer rejected
+PASS: duplicate available driver rejected
+PASS: missing available driver rejected
+PASS: orphan route rejected
+PASS: unknown record rejected
+PASS: capacity shortage rejected
+PASS: capacity failure preserves queues
+PASS: safe resource and record deletion
+PASS: seed does not overwrite data
+PASS: reports include correct summary
+PASS: 600 randomized workflow steps preserve all invariants
+
+TOTAL 66 checks passed.
+make: Leaving directory '/workspace/scratch/5cf5fb5ead73/Rushikesh_Dispatch_Ubuntu'

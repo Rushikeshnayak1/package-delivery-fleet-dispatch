@@ -1,0 +1,7 @@
+PASS: complete menu workflow and retry
+PASS: a second process restores delivered state and attempt count
+PASS: invalid numeric menu input recovers
+PASS: unknown tracking number returns safely to main menu
+PASS: corrupt startup preserves original file and returns failure
+PASS: EOF saves an empty snapshot and exits cleanly
+TOTAL 6 CLI integration scenarios passed.

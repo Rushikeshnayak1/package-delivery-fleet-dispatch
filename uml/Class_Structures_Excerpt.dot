@@ -1,0 +1,20 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.25", ranksep="0.65", fontname="DejaVu Sans"];
+ node [shape=record, fontname="DejaVu Sans", fontsize=12, style=filled, fillcolor="#F2F6FA", color="#193B52", margin="0.12,0.08"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#345A70"];
+
+ hash [label="{HashTable\<T\>|- buckets: vector\<LinkedList\<pair\<string,T\>\>\>\l- count: size_t\l|+ insert(key, const T&)\l+ find(key): T* / const T*\l+ erase(key): bool\l+ forEach(function) [const]\l- rehash(capacity)\l}"];
+ queue [label="{Queue\<T\>|- items: LinkedList\<T\>\l|+ enqueue(const T&)\l+ dequeue(): T\l+ front(): const T& [const]\l+ remove(const T&)\l}"];
+ list [label="{LinkedList\<T\>|- head, tail: Node\<T\>*\l- count: size_t\l|+ LinkedList() / copy constructor\l+ operator=() / destructor\l+ pushBack(const T&)\l+ popFront(): T\l+ removeIf(predicate)\l+ forEach(function) [const]\l}"];
+ listnode [label="{Node\<T\>|- data: T\l- next: Node\<T\>*\l|+ getData(): T& / const T&\l+ getNext() [const]\l+ setNext(Node\<T\>*)\l}"];
+ heap [label="{PriorityQueue\<T, Higher\>|- heap: vector\<T\>\l- higher: Higher\l|+ push(const T&)\l+ top(): const T& [const]\l+ pop(): T\l+ removeIf(predicate)\l- down(index)\l}"];
+ entry [label="{DispatchEntry|- id: string\l- priority: int; sequence: uint64\l|+ getters() [const]\l}"];
+ higher [label="{DispatchHigher|+ operator()(const DispatchEntry&, const DispatchEntry&) [const]\l}"];
+ queue -> list [dir=both,arrowtail=diamond,arrowhead=none,label="1 contains 1"];
+ hash -> list [dir=both,arrowtail=diamond,arrowhead=none,label="0..* chains of key/value entries"];
+ list -> listnode [dir=both,arrowtail=diamond,arrowhead=none,label="owns 0..* nodes"];
+ listnode -> listnode [label="next 0..1"];
+ heap -> entry [style=dashed,label="T = DispatchEntry"];
+ heap -> higher [style=dashed,label="Higher = DispatchHigher"];
+ {rank=same; hash; queue; heap;}
+}

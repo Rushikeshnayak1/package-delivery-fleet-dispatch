@@ -1,0 +1,35 @@
+DISPATCH 1
+NEXT 13
+R "R001" "Synthetic North District"
+R "R002" "Synthetic South District"
+D "D001" "Demo Driver One"
+D "D002" "Demo Driver Two"
+V "Van" "V001" 100
+V "Truck" "V002" 1000
+S "Express" "PKG8" "Demo Recipient 8" "Synthetic Address 8" 8 "R002" 8 "Pending" 0
+S "Fragile" "PKG3" "Demo Recipient 3" "Synthetic Address 3" 3 "R001" 3 "Pending" 0
+S "Fragile" "PKG9" "Demo Recipient 9" "Synthetic Address 9" 9 "R001" 9 "Pending" 0
+S "Fragile" "PKG6" "Demo Recipient 6" "Synthetic Address 6" 6 "R002" 6 "Pending" 0
+S "Standard" "PKG7" "Demo Recipient 7" "Synthetic Address 7" 7 "R001" 7 "Pending" 0
+S "Standard" "PKG1" "Demo Recipient 1" "Synthetic Address 1" 1 "R001" 1 "Pending" 0
+S "Standard" "PKG4" "Demo Recipient 4" "Synthetic Address 4" 4 "R002" 4 "Pending" 0
+S "Express" "PKG11" "Demo Recipient 11" "Synthetic Address 11" 11 "R001" 11 "Pending" 0
+S "Fragile" "PKG12" "Demo Recipient 12" "Synthetic Address 12" 12 "R002" 12 "Pending" 0
+S "Standard" "PKG10" "Demo Recipient 10" "Synthetic Address 10" 10 "R002" 10 "Pending" 0
+S "Express" "PKG2" "Demo Recipient 2" "Synthetic Address 2" 2 "R002" 2 "Pending" 0
+S "Express" "PKG5" "Demo Recipient 5" "Synthetic Address 5" 5 "R001" 5 "Pending" 0
+Q "D001"
+Q "D002"
+E "2026-11-19T19:44:40Z" "PKG1" "Created" "Standard shipment registered"
+E "2026-11-19T19:44:40Z" "PKG2" "Created" "Express shipment registered"
+E "2026-11-19T19:44:40Z" "PKG3" "Created" "Fragile shipment registered"
+E "2026-11-19T19:44:40Z" "PKG4" "Created" "Standard shipment registered"
+E "2026-11-19T19:44:40Z" "PKG5" "Created" "Express shipment registered"
+E "2026-11-19T19:44:40Z" "PKG6" "Created" "Fragile shipment registered"
+E "2026-11-19T19:44:40Z" "PKG7" "Created" "Standard shipment registered"
+E "2026-11-19T19:44:40Z" "PKG8" "Created" "Express shipment registered"
+E "2026-11-19T19:44:40Z" "PKG9" "Created" "Fragile shipment registered"
+E "2026-11-19T19:44:40Z" "PKG10" "Created" "Standard shipment registered"
+E "2026-11-19T19:44:40Z" "PKG11" "Created" "Express shipment registered"
+E "2026-11-19T19:44:40Z" "PKG12" "Created" "Fragile shipment registered"
+END 12

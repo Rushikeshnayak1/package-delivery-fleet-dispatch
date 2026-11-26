@@ -1,0 +1,50 @@
+PACKAGE DELIVERY & FLEET DISPATCH SYSTEM
+Rushikesh Nayak | CSC-6021 | Synthetic data only
+[Timing] startup_load: 128.931 us
+Startup load successful.
+
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: 
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: Tracking number: PKG2 | Express | Demo Recipient 2 | Synthetic Address 2 | 2 kg | route R002 | Delivered | attempts 2 | Dispatch before lower-priority parcels
+[Timing] search: 2.35 us
+
+SHIPMENTS
+1 Add
+2 Find by tracking number
+3 Find by status
+4 View all
+5 Update recipient/address
+6 Cancel
+7 Delete record
+0 Back
+Choice: 
+MAIN MENU
+1 Shipments
+2 Drivers, Vehicles and Routes
+3 Dispatch and Delivery
+4 Reports
+5 Persistence
+6 Performance benchmark (isolated data)
+7 Generate demo data (empty center only)
+0 Save and Exit
+Choice: Enter a whole number from 0 to 7.
+Choice: Enter a whole number from 0 to 7.
+Choice: [Timing] save: 57.368 us
+Save successful.
